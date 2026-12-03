@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Project outputs & large artifacts
+nlp_results/
+prediction_logs*/
+*.model
+*.joblib
+
+# OS files
+.DS_Store
+Thumbs.db
